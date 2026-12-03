@@ -1,0 +1,272 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2059475041126055936",
+    "conversation_id": "2112575626490319318",
+    "created_at": "2026-10-20T22:24:43.000Z",
+    "display_text_range": [
+      10,
+      16
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-20T23:24:43.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2112671380546429034"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 9,
+          "id": "2090749040585846784",
+          "start": 0,
+          "username": "dd_zc_zz"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2112671380546429034",
+    "in_reply_to_user_id": "2090749040585846784",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2112575626490319318",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@dd_zc_zz 生日快乐🎂🎉"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1024,
+        "media_key": "3_2112575618747654144",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HVFgVRSa4AAbowS.jpg",
+        "width": 473
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2059475041126055936",
+        "conversation_id": "2112575626490319318",
+        "created_at": "2026-10-20T22:24:43.000Z",
+        "display_text_range": [
+          10,
+          16
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-20T23:24:43.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2112671380546429034"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 9,
+              "id": "2090749040585846784",
+              "start": 0,
+              "username": "dd_zc_zz"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2112671380546429034",
+        "in_reply_to_user_id": "2090749040585846784",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2112575626490319318",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@dd_zc_zz 生日快乐🎂🎉"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2112575618747654144"
+          ]
+        },
+        "author_id": "2090749040585846784",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent and related to foods & beverages such as snacks, soft drinks, beers.",
+              "id": "1557696888568045569",
+              "name": "Food & Beverage Business"
+            }
+          }
+        ],
+        "conversation_id": "2112575626490319318",
+        "created_at": "2026-10-20T16:04:13.000Z",
+        "display_text_range": [
+          0,
+          0
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-20T17:04:13.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2112575626490319318"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/psmm7xG6cT",
+              "end": 23,
+              "expanded_url": "https://x.com/dd_zc_zz/status/2112575626490319318/photo/1",
+              "media_key": "3_2112575618747654144",
+              "start": 0,
+              "url": "https://t.co/psmm7xG6cT"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2112575626490319318",
+        "lang": "zxx",
+        "media_metadata": [
+          {
+            "media_key": "3_2112575618747654144"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 73,
+          "like_count": 5,
+          "quote_count": 0,
+          "reply_count": 6,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "https://t.co/psmm7xG6cT"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-05-27T03:21:44.000Z",
+        "description": "不od，不自割，喜欢打王者火影，新西兰留学生，各种人都可以来找我聊天，置顶进群加聊天方式，高强度刷推，全天在线，看到就会回",
+        "id": "2059475041126055936",
+        "is_identity_verified": false,
+        "location": "在哪都行",
+        "most_recent_tweet_id": "2112671380546429034",
+        "name": "忒修斯",
+        "pinned_tweet_id": "2107154647010193630",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2059475041126055936/1789920539",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2101334094059814912/fBA5vzo__normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 623,
+          "following_count": 509,
+          "like_count": 25401,
+          "listed_count": 0,
+          "media_count": 198,
+          "tweet_count": 1530
+        },
+        "url": "",
+        "username": "Texiusizhichuan",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-08-21T10:38:06.000Z",
+        "description": "前世：@_zz_h_dd_\n08 生理女",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 13,
+                "start": 3,
+                "username": "_zz_h_dd_"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/zzhdd",
+                "end": 23,
+                "expanded_url": "https://ngl.link/zzhdd",
+                "start": 0,
+                "url": "https://t.co/AZ2nginyRz"
+              }
+            ]
+          }
+        },
+        "id": "2090749040585846784",
+        "is_identity_verified": false,
+        "location": "心中",
+        "most_recent_tweet_id": "2112583945313473001",
+        "name": "スーユウ",
+        "pinned_tweet_id": "2101598305642004954",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2090749040585846784/1789379227",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2099434712448290817/3SS-WKuv_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 102,
+          "following_count": 121,
+          "like_count": 194,
+          "listed_count": 0,
+          "media_count": 5,
+          "tweet_count": 61
+        },
+        "url": "https://t.co/AZ2nginyRz",
+        "username": "dd_zc_zz",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

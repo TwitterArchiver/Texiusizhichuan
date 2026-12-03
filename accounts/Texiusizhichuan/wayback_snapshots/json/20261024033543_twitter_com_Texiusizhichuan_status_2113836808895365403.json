@@ -1,0 +1,226 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2059475041126055936",
+    "conversation_id": "2113836808895365403",
+    "created_at": "2026-10-24T03:35:43.000Z",
+    "display_text_range": [
+      0,
+      131
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-24T04:35:43.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2113836808895365403"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 12,
+          "id": "2090749040585846784",
+          "start": 3,
+          "username": "dd_zc_zz"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2113836808895365403",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 6
+    },
+    "referenced_tweets": [
+      {
+        "id": "2113826131199885526",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @dd_zc_zz: 我发现我大号小号到现在加起来700多fo没有搞过抽奖\n一等奖雪吻可折现20 ×1\n二等奖红包5元 ×1\n三等奖赛博飞吻 ×9999\n评论转帖关注参与\n我是穷人只能搞这些便宜货 对不起（最近要考证不知道拿不拿得到手机 \n10.26左右开"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2059475041126055936",
+        "conversation_id": "2113836808895365403",
+        "created_at": "2026-10-24T03:35:43.000Z",
+        "display_text_range": [
+          0,
+          131
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-24T04:35:43.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2113836808895365403"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "2090749040585846784",
+              "start": 3,
+              "username": "dd_zc_zz"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2113836808895365403",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 6
+        },
+        "referenced_tweets": [
+          {
+            "id": "2113826131199885526",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @dd_zc_zz: 我发现我大号小号到现在加起来700多fo没有搞过抽奖\n一等奖雪吻可折现20 ×1\n二等奖红包5元 ×1\n三等奖赛博飞吻 ×9999\n评论转帖关注参与\n我是穷人只能搞这些便宜货 对不起（最近要考证不知道拿不拿得到手机 \n10.26左右开"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2090749040585846784",
+        "conversation_id": "2113826131199885526",
+        "created_at": "2026-10-24T02:53:17.000Z",
+        "display_text_range": [
+          0,
+          117
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-24T03:53:17.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2113826131199885526"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2113826131199885526",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 188,
+          "like_count": 9,
+          "quote_count": 0,
+          "reply_count": 7,
+          "retweet_count": 6
+        },
+        "reply_settings": "everyone",
+        "text": "我发现我大号小号到现在加起来700多fo没有搞过抽奖\n一等奖雪吻可折现20 ×1\n二等奖红包5元 ×1\n三等奖赛博飞吻 ×9999\n评论转帖关注参与\n我是穷人只能搞这些便宜货 对不起（最近要考证不知道拿不拿得到手机 \n10.26左右开"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-05-27T03:21:44.000Z",
+        "description": "不od，不自割，喜欢打王者火影，新西兰留学生，各种人都可以来找我聊天，置顶进群加聊天方式，高强度刷推，全天在线，看到就会回",
+        "id": "2059475041126055936",
+        "is_identity_verified": false,
+        "location": "在哪都行",
+        "most_recent_tweet_id": "2113836821335662959",
+        "name": "忒修斯",
+        "pinned_tweet_id": "2107154647010193630",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2059475041126055936/1789920539",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2101334094059814912/fBA5vzo__normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 625,
+          "following_count": 510,
+          "like_count": 25426,
+          "listed_count": 0,
+          "media_count": 198,
+          "tweet_count": 1537
+        },
+        "url": "",
+        "username": "Texiusizhichuan",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-08-21T10:38:06.000Z",
+        "description": "前世：@_zz_h_dd_\n08 生理女",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 13,
+                "start": 3,
+                "username": "_zz_h_dd_"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/zzhdd",
+                "end": 23,
+                "expanded_url": "https://ngl.link/zzhdd",
+                "start": 0,
+                "url": "https://t.co/AZ2nginyRz"
+              }
+            ]
+          }
+        },
+        "id": "2090749040585846784",
+        "is_identity_verified": false,
+        "location": "心中",
+        "most_recent_tweet_id": "2113830759274541452",
+        "name": "スーユウ",
+        "pinned_tweet_id": "2101598305642004954",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2090749040585846784/1789379227",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2099434712448290817/3SS-WKuv_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 113,
+          "following_count": 124,
+          "like_count": 229,
+          "listed_count": 0,
+          "media_count": 7,
+          "tweet_count": 78
+        },
+        "url": "https://t.co/AZ2nginyRz",
+        "username": "dd_zc_zz",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

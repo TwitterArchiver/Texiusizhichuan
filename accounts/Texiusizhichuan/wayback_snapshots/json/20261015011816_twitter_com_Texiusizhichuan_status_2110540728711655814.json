@@ -1,0 +1,234 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2059475041126055936",
+    "conversation_id": "2110372674484805813",
+    "created_at": "2026-10-15T01:18:16.000Z",
+    "display_text_range": [
+      15,
+      18
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-15T02:18:16.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2110540728711655814"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 14,
+          "id": "1835719269314711552",
+          "start": 0,
+          "username": "520saber17265"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2110540728711655814",
+    "in_reply_to_user_id": "1835719269314711552",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2110453962688409963",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@520saber17265 你以为"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2059475041126055936",
+        "conversation_id": "2110372674484805813",
+        "created_at": "2026-10-15T01:18:16.000Z",
+        "display_text_range": [
+          15,
+          18
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-15T02:18:16.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2110540728711655814"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 14,
+              "id": "1835719269314711552",
+              "start": 0,
+              "username": "520saber17265"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2110540728711655814",
+        "in_reply_to_user_id": "1835719269314711552",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2110453962688409963",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@520saber17265 你以为"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1835719269314711552",
+        "conversation_id": "2110372674484805813",
+        "created_at": "2026-10-14T19:33:29.000Z",
+        "display_text_range": [
+          17,
+          20
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-14T20:33:29.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2110453962688409963"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 16,
+              "id": "2059475041126055936",
+              "start": 0,
+              "username": "Texiusizhichuan"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2110453962688409963",
+        "in_reply_to_user_id": "2059475041126055936",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 6,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2110372674484805813",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Texiusizhichuan 这么刁"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-05-27T03:21:44.000Z",
+        "description": "摆脱生活的枷锁，就算被命运捉弄\n友跨，不od，不自割，各种人都可以来找我聊天加聊天方式，（除了机器人和恶心人）高强度刷推，全天在线",
+        "id": "2059475041126055936",
+        "is_identity_verified": false,
+        "location": "在哪都行",
+        "most_recent_tweet_id": "2110540728711655814",
+        "name": "忒修斯",
+        "pinned_tweet_id": "2107154647010193630",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2059475041126055936/1789920539",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2101334094059814912/fBA5vzo__normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 621,
+          "following_count": 506,
+          "like_count": 24442,
+          "listed_count": 0,
+          "media_count": 195,
+          "tweet_count": 1497
+        },
+        "url": "",
+        "username": "Texiusizhichuan",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-09-16T16:36:01.000Z",
+        "description": "ow白金4探底选手，是拉玛刹雾子小手子😭（我是傻逼二次元🤓）3400实力选手，是蛇兜的主人，植物人百豪纲哈基鸣仙人兜大手子胖宝宝虎皮小手子，可代段位武斗国标",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "hyrz.qq.com/m/m202003/",
+                "end": 23,
+                "expanded_url": "https://hyrz.qq.com/m/m202003/",
+                "start": 0,
+                "url": "https://t.co/t9QinYcJdJ"
+              }
+            ]
+          }
+        },
+        "id": "1835719269314711552",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2110481845230170584",
+        "name": "药师兜【仙人模式】",
+        "pinned_tweet_id": "2066907857057108266",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1835719269314711552/1726597624",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2033943111391711235/xScZcccc_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 51,
+          "following_count": 147,
+          "like_count": 3796,
+          "listed_count": 0,
+          "media_count": 98,
+          "tweet_count": 1167
+        },
+        "url": "https://t.co/t9QinYcJdJ",
+        "username": "520saber17265",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

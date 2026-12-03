@@ -1,0 +1,286 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2107154631516442624",
+        "3_2107154631495405569",
+        "3_2107154631482875905",
+        "3_2107154631503843328"
+      ]
+    },
+    "author_id": "2059475041126055936",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+          "id": "1557696940178935808",
+          "name": "Gaming Business"
+        }
+      }
+    ],
+    "conversation_id": "2107154647010193630",
+    "created_at": "2026-10-05T17:03:11.000Z",
+    "display_text_range": [
+      0,
+      110
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-05T18:03:11.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2107154647010193630"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "pic.x.com/wGWVzelv0S",
+          "end": 134,
+          "expanded_url": "https://x.com/Texiusizhichuan/status/2107154647010193630/photo/1",
+          "media_key": "3_2107154631516442624",
+          "start": 111,
+          "url": "https://t.co/wGWVzelv0S"
+        },
+        {
+          "display_url": "pic.x.com/wGWVzelv0S",
+          "end": 134,
+          "expanded_url": "https://x.com/Texiusizhichuan/status/2107154647010193630/photo/1",
+          "media_key": "3_2107154631495405569",
+          "start": 111,
+          "url": "https://t.co/wGWVzelv0S"
+        },
+        {
+          "display_url": "pic.x.com/wGWVzelv0S",
+          "end": 134,
+          "expanded_url": "https://x.com/Texiusizhichuan/status/2107154647010193630/photo/1",
+          "media_key": "3_2107154631482875905",
+          "start": 111,
+          "url": "https://t.co/wGWVzelv0S"
+        },
+        {
+          "display_url": "pic.x.com/wGWVzelv0S",
+          "end": 134,
+          "expanded_url": "https://x.com/Texiusizhichuan/status/2107154647010193630/photo/1",
+          "media_key": "3_2107154631503843328",
+          "start": 111,
+          "url": "https://t.co/wGWVzelv0S"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2107154647010193630",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2107154631516442624"
+      },
+      {
+        "media_key": "3_2107154631495405569"
+      },
+      {
+        "media_key": "3_2107154631482875905"
+      },
+      {
+        "media_key": "3_2107154631503843328"
+      }
+    ],
+    "note_tweet": {
+      "entities": {},
+      "text": "第一张：我的画作，如果看着不清晰我都推文都有的哦，也会一直画下去的\n第二张：我的个人介绍及相关想法\n第三张：我的各种群及赞赏码，喜欢聊天的进QQ群，tg群不怎么说话，赞赏的钱会全部用于存钱买画画平板，各位有意可以赞助一下\n第四张：什么？！你要问我这是啥，那我就得说前面忘了，中间忘了，后面忘了，这是我第二次上超影，为什么第一次不接下来，因为我懒得把两张图片搞在一起了，ai好慢"
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "reply_settings": "everyone",
+    "text": "第一张：我的画作，如果看着不清晰我都推文都有的哦，也会一直画下去的\n第二张：我的个人介绍及相关想法\n第三张：我的各种群及赞赏码，喜欢聊天的进QQ群，tg群不怎么说话，赞赏的钱会全部用于存钱买画画平板，各位有意可以赞助一下 https://t.co/wGWVzelv0S"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2000,
+        "media_key": "3_2107154631516442624",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HT4d-SJbUAAlVm7.jpg",
+        "width": 632
+      },
+      {
+        "height": 2000,
+        "media_key": "3_2107154631495405569",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HT4d-SEaUAEKMx7.jpg",
+        "width": 833
+      },
+      {
+        "height": 2000,
+        "media_key": "3_2107154631482875905",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HT4d-SBbIAEcqhf.jpg",
+        "width": 1682
+      },
+      {
+        "height": 932,
+        "media_key": "3_2107154631503843328",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HT4d-SGbEAAWKrL.jpg",
+        "width": 2048
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2107154631516442624",
+            "3_2107154631495405569",
+            "3_2107154631482875905",
+            "3_2107154631503843328"
+          ]
+        },
+        "author_id": "2059475041126055936",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2107154647010193630",
+        "created_at": "2026-10-05T17:03:11.000Z",
+        "display_text_range": [
+          0,
+          110
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-05T18:03:11.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2107154647010193630"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/wGWVzelv0S",
+              "end": 134,
+              "expanded_url": "https://x.com/Texiusizhichuan/status/2107154647010193630/photo/1",
+              "media_key": "3_2107154631516442624",
+              "start": 111,
+              "url": "https://t.co/wGWVzelv0S"
+            },
+            {
+              "display_url": "pic.x.com/wGWVzelv0S",
+              "end": 134,
+              "expanded_url": "https://x.com/Texiusizhichuan/status/2107154647010193630/photo/1",
+              "media_key": "3_2107154631495405569",
+              "start": 111,
+              "url": "https://t.co/wGWVzelv0S"
+            },
+            {
+              "display_url": "pic.x.com/wGWVzelv0S",
+              "end": 134,
+              "expanded_url": "https://x.com/Texiusizhichuan/status/2107154647010193630/photo/1",
+              "media_key": "3_2107154631482875905",
+              "start": 111,
+              "url": "https://t.co/wGWVzelv0S"
+            },
+            {
+              "display_url": "pic.x.com/wGWVzelv0S",
+              "end": 134,
+              "expanded_url": "https://x.com/Texiusizhichuan/status/2107154647010193630/photo/1",
+              "media_key": "3_2107154631503843328",
+              "start": 111,
+              "url": "https://t.co/wGWVzelv0S"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2107154647010193630",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2107154631516442624"
+          },
+          {
+            "media_key": "3_2107154631495405569"
+          },
+          {
+            "media_key": "3_2107154631482875905"
+          },
+          {
+            "media_key": "3_2107154631503843328"
+          }
+        ],
+        "note_tweet": {
+          "entities": {},
+          "text": "第一张：我的画作，如果看着不清晰我都推文都有的哦，也会一直画下去的\n第二张：我的个人介绍及相关想法\n第三张：我的各种群及赞赏码，喜欢聊天的进QQ群，tg群不怎么说话，赞赏的钱会全部用于存钱买画画平板，各位有意可以赞助一下\n第四张：什么？！你要问我这是啥，那我就得说前面忘了，中间忘了，后面忘了，这是我第二次上超影，为什么第一次不接下来，因为我懒得把两张图片搞在一起了，ai好慢"
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "第一张：我的画作，如果看着不清晰我都推文都有的哦，也会一直画下去的\n第二张：我的个人介绍及相关想法\n第三张：我的各种群及赞赏码，喜欢聊天的进QQ群，tg群不怎么说话，赞赏的钱会全部用于存钱买画画平板，各位有意可以赞助一下 https://t.co/wGWVzelv0S"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-05-27T03:21:44.000Z",
+        "description": "摆脱生活的枷锁，就算被命运捉弄\n友跨，不od，不自割，各种人都可以来找我聊天加聊天方式，（除了机器人和恶心人）高强度刷推，全天在线",
+        "id": "2059475041126055936",
+        "is_identity_verified": false,
+        "location": "在哪都行",
+        "most_recent_tweet_id": "2107154647010193630",
+        "name": "忒修斯",
+        "pinned_tweet_id": "2103158764249706520",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2059475041126055936/1789920539",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2101334094059814912/fBA5vzo__normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 590,
+          "following_count": 477,
+          "like_count": 23690,
+          "listed_count": 0,
+          "media_count": 189,
+          "tweet_count": 1467
+        },
+        "url": "",
+        "username": "Texiusizhichuan",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

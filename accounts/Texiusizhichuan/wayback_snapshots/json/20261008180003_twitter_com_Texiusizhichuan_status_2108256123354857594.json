@@ -1,0 +1,160 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2108256117797408769"
+      ]
+    },
+    "author_id": "2059475041126055936",
+    "conversation_id": "2108256123354857594",
+    "created_at": "2026-10-08T18:00:03.000Z",
+    "display_text_range": [
+      0,
+      8
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-08T19:00:03.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2108256123354857594"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "pic.x.com/7moCxKBZx1",
+          "end": 32,
+          "expanded_url": "https://x.com/Texiusizhichuan/status/2108256123354857594/photo/1",
+          "media_key": "3_2108256117797408769",
+          "start": 9,
+          "url": "https://t.co/7moCxKBZx1"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2108256123354857594",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2108256117797408769"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 1,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "reply_settings": "everyone",
+    "text": "很用心欧，谢谢你 https://t.co/7moCxKBZx1"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1536,
+        "media_key": "3_2108256117797408769",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HUIHxOTb0AEXftM.jpg",
+        "width": 2048
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2108256117797408769"
+          ]
+        },
+        "author_id": "2059475041126055936",
+        "conversation_id": "2108256123354857594",
+        "created_at": "2026-10-08T18:00:03.000Z",
+        "display_text_range": [
+          0,
+          8
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-08T19:00:03.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2108256123354857594"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/7moCxKBZx1",
+              "end": 32,
+              "expanded_url": "https://x.com/Texiusizhichuan/status/2108256123354857594/photo/1",
+              "media_key": "3_2108256117797408769",
+              "start": 9,
+              "url": "https://t.co/7moCxKBZx1"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2108256123354857594",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2108256117797408769"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 1,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "很用心欧，谢谢你 https://t.co/7moCxKBZx1"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-05-27T03:21:44.000Z",
+        "description": "摆脱生活的枷锁，就算被命运捉弄\n友跨，不od，不自割，各种人都可以来找我聊天加聊天方式，（除了机器人和恶心人）高强度刷推，全天在线",
+        "id": "2059475041126055936",
+        "is_identity_verified": false,
+        "location": "在哪都行",
+        "most_recent_tweet_id": "2108256123354857594",
+        "name": "忒修斯",
+        "pinned_tweet_id": "2107154647010193630",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2059475041126055936/1789920539",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2101334094059814912/fBA5vzo__normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 607,
+          "following_count": 486,
+          "like_count": 23889,
+          "listed_count": 0,
+          "media_count": 191,
+          "tweet_count": 1474
+        },
+        "url": "",
+        "username": "Texiusizhichuan",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

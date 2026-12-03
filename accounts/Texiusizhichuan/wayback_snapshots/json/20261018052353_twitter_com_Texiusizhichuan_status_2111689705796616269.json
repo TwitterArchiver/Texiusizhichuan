@@ -1,0 +1,219 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2059475041126055936",
+    "conversation_id": "2111689705796616269",
+    "created_at": "2026-10-18T05:23:53.000Z",
+    "display_text_range": [
+      0,
+      140
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-18T06:23:53.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2111689705796616269"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 15,
+          "id": "1928052064728535049",
+          "start": 3,
+          "username": "crushon0910"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2111689705796616269",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 36
+    },
+    "referenced_tweets": [
+      {
+        "id": "2110399590889652448",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @crushon0910: 我200fo要发点抠门的粉福\n参加：转评赞此条\n200fo开抽，自此7天后开奖\n20名额\n1.如果没有英文名，免费设计英文名+艺术签\n2.手写cn+英文名+可定制祝福\n3.根据cn和主页内容随机产出诗歌或小随笔。（这个真的看灵感看缘分的）\n视情…"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2059475041126055936",
+        "conversation_id": "2111689705796616269",
+        "created_at": "2026-10-18T05:23:53.000Z",
+        "display_text_range": [
+          0,
+          140
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-18T06:23:53.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2111689705796616269"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "1928052064728535049",
+              "start": 3,
+              "username": "crushon0910"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2111689705796616269",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 36
+        },
+        "referenced_tweets": [
+          {
+            "id": "2110399590889652448",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @crushon0910: 我200fo要发点抠门的粉福\n参加：转评赞此条\n200fo开抽，自此7天后开奖\n20名额\n1.如果没有英文名，免费设计英文名+艺术签\n2.手写cn+英文名+可定制祝福\n3.根据cn和主页内容随机产出诗歌或小随笔。（这个真的看灵感看缘分的）\n视情…"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1928052064728535049",
+        "conversation_id": "2110399590889652448",
+        "created_at": "2026-10-14T15:57:26.000Z",
+        "display_text_range": [
+          0,
+          150
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-14T16:54:08.000Z",
+          "edits_remaining": 3,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2110398762485215571",
+          "2110399056623411212",
+          "2110399590889652448"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2110399590889652448",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {},
+          "text": "我200fo要发点抠门的粉福\n参加：转评赞此条\n200fo开抽，自此7天后开奖\n20名额\n1.如果没有英文名，免费设计英文名+艺术签\n2.手写cn+英文名+可定制祝福\n3.根据cn和主页内容随机产出诗歌或小随笔。（这个真的看灵感看缘分的）\n视情况吧抽到由我3选n\n（每个项目都会录制视频+拍摄照片）！\n如果不想要以上所有项目。。请跟我沟通想要的手写内容。\n实在不行就只能折现了\n考虑到我的经济情况。\n2r。（我很抱歉）"
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 2,
+          "impression_count": 2069,
+          "like_count": 58,
+          "quote_count": 3,
+          "reply_count": 32,
+          "retweet_count": 36
+        },
+        "reply_settings": "everyone",
+        "text": "我200fo要发点抠门的粉福\n参加：转评赞此条\n200fo开抽，自此7天后开奖\n20名额\n1.如果没有英文名，免费设计英文名+艺术签\n2.手写cn+英文名+可定制祝福\n3.根据cn和主页内容随机产出诗歌或小随笔。（这个真的看灵感看缘分的）\n视情况吧抽到由我3选n\n（每个项目都会录制视频+拍摄照片）！"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-05-27T03:21:44.000Z",
+        "description": "摆脱生活的枷锁，就算被命运捉弄\n友跨，不od，不自割，各种人都可以来找我聊天加聊天方式，（除了机器人和恶心人）高强度刷推，全天在线",
+        "id": "2059475041126055936",
+        "is_identity_verified": false,
+        "location": "在哪都行",
+        "most_recent_tweet_id": "2111689705796616269",
+        "name": "忒修斯",
+        "pinned_tweet_id": "2107154647010193630",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2059475041126055936/1789920539",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2101334094059814912/fBA5vzo__normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 629,
+          "following_count": 520,
+          "like_count": 25096,
+          "listed_count": 0,
+          "media_count": 197,
+          "tweet_count": 1524
+        },
+        "url": "",
+        "username": "Texiusizhichuan",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-05-29T11:33:42.000Z",
+        "description": "泽/小泽 09 isfp-a\n\n自我探索/负能碎碎念/人生思考\nwmc（偶尔）\n\n可能含有的心理健康问题：\nosdd-1b ocd\n\n可直fo/但会查成分/聊骚约炮秒屏\n其实我是餐券 想多互fo\n匿名向我发消息：https://t.co/bMedcJas9B",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "ngl.link/x.x18117",
+                "end": 129,
+                "expanded_url": "https://ngl.link/x.x18117",
+                "start": 106,
+                "url": "https://t.co/bMedcJas9B"
+              }
+            ]
+          }
+        },
+        "id": "1928052064728535049",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2111686780873494691",
+        "name": "𝐷𝑜𝑣/𝓥𝓲𝓬.",
+        "pinned_tweet_id": "2110753166991978903",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1928052064728535049/1791377972",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2103462885678788608/ryOxCm2F_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 204,
+          "following_count": 206,
+          "like_count": 3070,
+          "listed_count": 0,
+          "media_count": 191,
+          "tweet_count": 1676
+        },
+        "url": "",
+        "username": "crushon0910",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

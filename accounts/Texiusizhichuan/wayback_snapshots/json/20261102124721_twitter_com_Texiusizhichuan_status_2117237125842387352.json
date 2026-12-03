@@ -1,0 +1,201 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2117237120557559808"
+      ]
+    },
+    "author_id": "2059475041126055936",
+    "conversation_id": "2117237125842387352",
+    "created_at": "2026-11-02T12:47:21.000Z",
+    "display_text_range": [
+      0,
+      25
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-02T13:47:04.000Z",
+      "edits_remaining": 4,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2117237053708771378",
+      "2117237125842387352"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "pic.x.com/Pe9W136Uv5",
+          "end": 49,
+          "expanded_url": "https://x.com/Texiusizhichuan/status/2117237125842387352/photo/1",
+          "media_key": "3_2117237120557559808",
+          "start": 26,
+          "url": "https://t.co/Pe9W136Uv5"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2117237125842387352",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2117237120557559808"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 1,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "reply_settings": "everyone",
+    "text": "竟然一次性就打成了完美结局，不过忽略我的死亡次数吧 https://t.co/Pe9W136Uv5"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1536,
+        "media_key": "3_2117237120557559808",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWHv8YwasAAorpv.jpg",
+        "width": 2048
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2059475041126055936",
+        "conversation_id": "2117237053708771378",
+        "created_at": "2026-11-02T12:47:04.000Z",
+        "display_text_range": [
+          0,
+          25
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-02T13:47:04.000Z",
+          "edits_remaining": 4,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2117237053708771378",
+          "2117237125842387352"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2117237053708771378",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 1,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "竟然一次性就打成了完美结局，不过忽略我的死亡次数吧"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2117237120557559808"
+          ]
+        },
+        "author_id": "2059475041126055936",
+        "conversation_id": "2117237125842387352",
+        "created_at": "2026-11-02T12:47:21.000Z",
+        "display_text_range": [
+          0,
+          25
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-02T13:47:04.000Z",
+          "edits_remaining": 4,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2117237053708771378",
+          "2117237125842387352"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/Pe9W136Uv5",
+              "end": 49,
+              "expanded_url": "https://x.com/Texiusizhichuan/status/2117237125842387352/photo/1",
+              "media_key": "3_2117237120557559808",
+              "start": 26,
+              "url": "https://t.co/Pe9W136Uv5"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2117237125842387352",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2117237120557559808"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 1,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "竟然一次性就打成了完美结局，不过忽略我的死亡次数吧 https://t.co/Pe9W136Uv5"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-05-27T03:21:44.000Z",
+        "description": "不od，不自割，喜欢打王者火影，新西兰留学生，各种人都可以来找我聊天，置顶进群加聊天方式，高强度刷推，全天在线，看到就会回",
+        "id": "2059475041126055936",
+        "is_identity_verified": false,
+        "location": "在哪都行",
+        "most_recent_tweet_id": "2117237125842387352",
+        "name": "忒修斯",
+        "pinned_tweet_id": "2107154647010193630",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2059475041126055936/1789920539",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2101334094059814912/fBA5vzo__normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 635,
+          "following_count": 517,
+          "like_count": 25415,
+          "listed_count": 0,
+          "media_count": 202,
+          "tweet_count": 1552
+        },
+        "url": "",
+        "username": "Texiusizhichuan",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

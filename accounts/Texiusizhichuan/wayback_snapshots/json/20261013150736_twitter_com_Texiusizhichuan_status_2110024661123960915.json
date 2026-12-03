@@ -1,0 +1,307 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2059475041126055936",
+    "conversation_id": "2110013509451092208",
+    "created_at": "2026-10-13T15:07:36.000Z",
+    "display_text_range": [
+      25,
+      31
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-13T16:07:36.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2110024661123960915"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 13,
+          "id": "1593799138893873152",
+          "start": 0,
+          "username": "Fuugetsu_808"
+        },
+        {
+          "end": 24,
+          "id": "2088610517720158208",
+          "start": 14,
+          "username": "LinQi_AWA"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2110024661123960915",
+    "in_reply_to_user_id": "1593799138893873152",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2110020303002964375",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@Fuugetsu_808 @LinQi_AWA 嗯嗯，你也是"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2059475041126055936",
+        "conversation_id": "2110013509451092208",
+        "created_at": "2026-10-13T15:07:36.000Z",
+        "display_text_range": [
+          25,
+          31
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-13T16:07:36.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2110024661123960915"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "1593799138893873152",
+              "start": 0,
+              "username": "Fuugetsu_808"
+            },
+            {
+              "end": 24,
+              "id": "2088610517720158208",
+              "start": 14,
+              "username": "LinQi_AWA"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2110024661123960915",
+        "in_reply_to_user_id": "1593799138893873152",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2110020303002964375",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Fuugetsu_808 @LinQi_AWA 嗯嗯，你也是"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1593799138893873152",
+        "conversation_id": "2110013509451092208",
+        "created_at": "2026-10-13T14:50:17.000Z",
+        "display_text_range": [
+          28,
+          35
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-13T15:50:17.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2110020303002964375"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 16,
+              "id": "2059475041126055936",
+              "start": 0,
+              "username": "Texiusizhichuan"
+            },
+            {
+              "end": 27,
+              "id": "2088610517720158208",
+              "start": 17,
+              "username": "LinQi_AWA"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2110020303002964375",
+        "in_reply_to_user_id": "2059475041126055936",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 11,
+          "like_count": 1,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2110013509451092208",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Texiusizhichuan @LinQi_AWA 喵 要好好的哦"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-05-27T03:21:44.000Z",
+        "description": "摆脱生活的枷锁，就算被命运捉弄\n友跨，不od，不自割，各种人都可以来找我聊天加聊天方式，（除了机器人和恶心人）高强度刷推，全天在线",
+        "id": "2059475041126055936",
+        "is_identity_verified": false,
+        "location": "在哪都行",
+        "most_recent_tweet_id": "2110024661123960915",
+        "name": "忒修斯",
+        "pinned_tweet_id": "2107154647010193630",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2059475041126055936/1789920539",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2101334094059814912/fBA5vzo__normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 620,
+          "following_count": 504,
+          "like_count": 24376,
+          "listed_count": 0,
+          "media_count": 195,
+          "tweet_count": 1493
+        },
+        "url": "",
+        "username": "Texiusizhichuan",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2022-11-19T02:52:11.000Z",
+        "description": "川なに水上を尋ねけむ物思ふ時の我が身なりけり",
+        "id": "1593799138893873152",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2110020303002964375",
+        "name": "ふうげつを友とする",
+        "pinned_tweet_id": "2044090017514168709",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1593799138893873152/1786224982",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2044101857984032769/fHN5NJn1_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 6523,
+          "following_count": 1990,
+          "like_count": 100504,
+          "listed_count": 13,
+          "media_count": 2169,
+          "tweet_count": 15097
+        },
+        "url": "",
+        "username": "Fuugetsu_808",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-08-15T13:03:50.000Z",
+        "description": "|MY Love:@LYX091128|\n|草履蟲2.0|武漢城|♂️|林栖|花果山帝國元首|\n|妹妹@xian_zi17640|\n|可愛弟弟：@a_username_owo|\n|姐姐@nekotanko_shiro|\n|笨笨：@hgz91YIP|",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 19,
+                "start": 9,
+                "username": "LYX091128"
+              },
+              {
+                "end": 64,
+                "start": 51,
+                "username": "xian_zi17640"
+              },
+              {
+                "end": 87,
+                "start": 72,
+                "username": "a_username_owo"
+              },
+              {
+                "end": 108,
+                "start": 92,
+                "username": "nekotanko_shiro"
+              },
+              {
+                "end": 123,
+                "start": 114,
+                "username": "hgz91YIP"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "LinQi.wiki",
+                "end": 23,
+                "expanded_url": "http://LinQi.wiki",
+                "start": 0,
+                "url": "https://t.co/T3GAHvlH1B"
+              }
+            ]
+          }
+        },
+        "id": "2088610517720158208",
+        "is_identity_verified": false,
+        "location": "冷雨心里",
+        "most_recent_tweet_id": "2110018748086382633",
+        "name": "LinQi",
+        "pinned_tweet_id": "2092629102939292144",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2088610517720158208/1786866913",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2097483103761580032/DC1w9hqc_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 298,
+          "following_count": 430,
+          "like_count": 12564,
+          "listed_count": 0,
+          "media_count": 172,
+          "tweet_count": 810
+        },
+        "url": "https://t.co/T3GAHvlH1B",
+        "username": "LinQi_AWA",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

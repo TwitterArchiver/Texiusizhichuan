@@ -1,0 +1,230 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2059475041126055936",
+    "conversation_id": "2113299349820321858",
+    "created_at": "2026-10-22T16:31:36.000Z",
+    "display_text_range": [
+      14,
+      17
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-22T17:31:36.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2113307293886693404"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 13,
+          "id": "1689906518446182400",
+          "start": 0,
+          "username": "KiriyoruYuki"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2113307293886693404",
+    "in_reply_to_user_id": "1689906518446182400",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2113299349820321858",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@KiriyoruYuki 色快乐"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2059475041126055936",
+        "conversation_id": "2113299349820321858",
+        "created_at": "2026-10-22T16:31:36.000Z",
+        "display_text_range": [
+          14,
+          17
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-22T17:31:36.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2113307293886693404"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "1689906518446182400",
+              "start": 0,
+              "username": "KiriyoruYuki"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2113307293886693404",
+        "in_reply_to_user_id": "1689906518446182400",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2113299349820321858",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@KiriyoruYuki 色快乐"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1689906518446182400",
+        "conversation_id": "2113299349820321858",
+        "created_at": "2026-10-22T16:00:02.000Z",
+        "display_text_range": [
+          0,
+          148
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-22T17:00:02.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2113299349820321858"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2113299349820321858",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {
+            "urls": [
+              {
+                "display_url": "open.spotify.com/track/1r4zHZmx…",
+                "end": 173,
+                "expanded_url": "https://open.spotify.com/track/1r4zHZmxCCLRVjfLkMFTxx?si=yr7H5j5ZTm-8NLUM_tSVXA&utm_source=copy-link",
+                "start": 150,
+                "url": "https://t.co/mjq5qpVRbp"
+              }
+            ]
+          },
+          "text": "19\n成年已经一年了啊……\n不知道该说什么\n\n那就谨以此曲纪念我的19岁生日吧\n「僕らは童貞」ーadult family\n「俺たちは今日も、童貞だ」\n「明日も僕らは童貞だ」\nそれなら\n「素敵な童貞になるんだよ、と」\n\n「童貞 童貞 童貞 童貞 童貞 童貞\n　童貞 童貞 童貞 童貞 童貞 童貞！」\n\nhttps://t.co/mjq5qpVRbp"
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 74,
+          "like_count": 7,
+          "quote_count": 0,
+          "reply_count": 6,
+          "retweet_count": 1
+        },
+        "reply_settings": "everyone",
+        "text": "19\n成年已经一年了啊……\n不知道该说什么\n\n那就谨以此曲纪念我的19岁生日吧\n「僕らは童貞」ーadult family\n「俺たちは今日も、童貞だ」\n「明日も僕らは童貞だ」\nそれなら\n「素敵な童貞になるんだよ、と」\n\n「童貞 童貞 童貞 童貞 童貞 童貞\n　童貞 童貞 童貞 童貞 童貞 童貞！」"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-05-27T03:21:44.000Z",
+        "description": "不od，不自割，喜欢打王者火影，新西兰留学生，各种人都可以来找我聊天，置顶进群加聊天方式，高强度刷推，全天在线，看到就会回",
+        "id": "2059475041126055936",
+        "is_identity_verified": false,
+        "location": "在哪都行",
+        "most_recent_tweet_id": "2113307293886693404",
+        "name": "忒修斯",
+        "pinned_tweet_id": "2107154647010193630",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2059475041126055936/1789920539",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2101334094059814912/fBA5vzo__normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 622,
+          "following_count": 509,
+          "like_count": 25420,
+          "listed_count": 0,
+          "media_count": 198,
+          "tweet_count": 1533
+        },
+        "url": "",
+        "username": "Texiusizhichuan",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2023-08-11T07:48:33.000Z",
+        "description": "乱fo乱评乱发帖号…\n我是谁?是一个混了18年然后发现自己废物一个可是又想打游戏玩刀做刀学日语润出去可实际进度为0并因太孤寂于是觉醒自恨人格妄图提升自己却只能在广东某破本计科混日子同时慢慢追寻理想的生理男心理enby🏳️‍🌈永恒轮回重度玩家呀\n欢迎找我闲聊,在没有现实顾虑的这里\n也许我能给你些不一样的回复",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/KiriyoruYuki",
+                "end": 23,
+                "expanded_url": "http://t.me/KiriyoruYuki",
+                "start": 0,
+                "url": "https://t.co/RnF1R1Npho"
+              }
+            ]
+          }
+        },
+        "id": "1689906518446182400",
+        "is_identity_verified": false,
+        "location": "廣東童貞技師大學",
+        "most_recent_tweet_id": "2113305003603677276",
+        "name": "霧夜 ユキ",
+        "pinned_tweet_id": "2106309450055217181",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1689906518446182400/1787450981",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2110040178958168064/BuMisjb2_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 363,
+          "following_count": 460,
+          "like_count": 5056,
+          "listed_count": 0,
+          "media_count": 110,
+          "tweet_count": 1029
+        },
+        "url": "https://t.co/RnF1R1Npho",
+        "username": "KiriyoruYuki",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

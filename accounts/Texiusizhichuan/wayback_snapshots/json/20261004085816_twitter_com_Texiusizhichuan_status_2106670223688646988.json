@@ -1,0 +1,231 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2059475041126055936",
+    "conversation_id": "2106413130410774880",
+    "created_at": "2026-10-04T08:58:16.000Z",
+    "display_text_range": [
+      17,
+      21
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-04T09:58:16.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2106670223688646988"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 16,
+          "id": "2084940291262599168",
+          "start": 0,
+          "username": "Dabendaizhixq05"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2106670223688646988",
+    "in_reply_to_user_id": "2084940291262599168",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2106668906643698135",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@Dabendaizhixq05 谢谢你欧"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2059475041126055936",
+        "conversation_id": "2106413130410774880",
+        "created_at": "2026-10-04T08:58:16.000Z",
+        "display_text_range": [
+          17,
+          21
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-04T09:58:16.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2106670223688646988"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 16,
+              "id": "2084940291262599168",
+              "start": 0,
+              "username": "Dabendaizhixq05"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2106670223688646988",
+        "in_reply_to_user_id": "2084940291262599168",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2106668906643698135",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Dabendaizhixq05 谢谢你欧"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2084940291262599168",
+        "conversation_id": "2106413130410774880",
+        "created_at": "2026-10-04T08:53:02.000Z",
+        "display_text_range": [
+          17,
+          24
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-04T09:53:02.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2106668906643698135"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 16,
+              "id": "2059475041126055936",
+              "start": 0,
+              "username": "Texiusizhichuan"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2106668906643698135",
+        "in_reply_to_user_id": "2059475041126055936",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 2,
+          "like_count": 1,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2106413130410774880",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Texiusizhichuan 可以的，很棒了"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-05-27T03:21:44.000Z",
+        "description": "摆脱生活的枷锁，就算被命运捉弄\n友跨，不od，不自割，各种人都可以来找我聊天加聊天方式，（除了机器人和恶心人）高强度刷推，全天在线",
+        "id": "2059475041126055936",
+        "is_identity_verified": false,
+        "location": "在哪都行",
+        "most_recent_tweet_id": "2106670223688646988",
+        "name": "忒修斯",
+        "pinned_tweet_id": "2103158764249706520",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2059475041126055936/1789920539",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2101334094059814912/fBA5vzo__normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 588,
+          "following_count": 477,
+          "like_count": 23630,
+          "listed_count": 0,
+          "media_count": 188,
+          "tweet_count": 1464
+        },
+        "url": "",
+        "username": "Texiusizhichuan",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-08-05T09:53:10.000Z",
+        "description": "友跨【不含糖】\n好兄弟@XQian_12321\n有点性别认知障碍\n平常发的都比较乱如果有你喜欢的我可以多发一些(当然感觉不太可能会找我)，如果不开心的话我可以陪陪你的，欢迎互fo哦天天开心陌生人",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 23,
+                "start": 11,
+                "username": "XQian_12321"
+              }
+            ]
+          }
+        },
+        "id": "2084940291262599168",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2106669710997848406",
+        "name": "大笨呆汁🏳️‍⚧️",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2084940291262599168/1785997479",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2084940999214985217/VIqFVP3n_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 8,
+          "following_count": 6,
+          "like_count": 129,
+          "listed_count": 0,
+          "media_count": 5,
+          "tweet_count": 19
+        },
+        "url": "",
+        "username": "Dabendaizhixq05",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}
